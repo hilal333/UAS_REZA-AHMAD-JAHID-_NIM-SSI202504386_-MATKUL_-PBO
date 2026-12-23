@@ -1,0 +1,24 @@
+### GET semua mahasiswa
+GET http://127.0.0.1:5000/mahasiswa
+
+### POST tambah mahasiswa
+POST http://127.0.0.1:5000/mahasiswa
+Content-Type: application/json
+
+{
+    "nama": "Reza Ahmad Jahid",
+    "nim": "SSI202504386",
+    "jurusan": "Sistem Informasi"
+}
+
+### PUT update mahasiswa
+PUT http://127.0.0.1:5000/mahasiswa/SSI202504386
+Content-Type: application/json
+
+{
+    "nama": "Reza Ahmad Jahid",
+    "jurusan": "Sistem Informasi"
+}
+
+### DELETE hapus mahasiswa
+DELETE http://127.0.0.1:5000/mahasiswa/SSI202504386
